@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Hotel Good News in Lira, Uganda. Explore guest rooms, restaurant and event facilities, and contact reception to plan your stay.">
+  <title>Hotel Good News, Lira | Accommodation, Dining & Meetings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Hotel Good News home">
+        <span class="brand-mark">H</span>
+        <span class="brand-text">Hotel Good News<small>Lira, Uganda</small></span>
+      </a>
+      <button class="menu-toggle icon-btn" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="rooms.html">Rooms</a>
+        <a href="dining.html">Dining</a>
+        <a href="conferences.html">Conferences</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Location</a>
+        <a href="about.html">About</a>
+        <button class="btn btn-primary" data-book>Request Booking</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="carousel" data-carousel data-interval="5500" role="region" aria-label="Hotel photo carousel" tabindex="0">
+        <div class="carousel-track">
+          <div class="carousel-slide active"><img src="hotel-good-news-photo-pack/public/images/hotel-good-news/01-exterior/01-hotel-building-hero.jpg" alt="Hotel Good News street-facing exterior"></div>
+          <div class="carousel-slide" aria-hidden="true"><img src="hotel-good-news-photo-pack/public/images/hotel-good-news/05-dining-bar/29-restaurant-dining-hero.jpg" alt="Hotel Good News restaurant dining area"></div>
+          <div class="carousel-slide" aria-hidden="true"><img src="hotel-good-news-photo-pack/public/images/hotel-good-news/02-reception-lobby/05-lobby-lounge.jpg" alt="Hotel Good News reception lounge"></div>
+        </div>
+        <div class="carousel-overlay"></div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Previous photo">‹</button>
+          <div class="carousel-dots" aria-label="Choose photo">
+            <button class="carousel-dot active" type="button" aria-label="Show photo 1" aria-current="true"></button>
+            <button class="carousel-dot" type="button" aria-label="Show photo 2"></button>
+            <button class="carousel-dot" type="button" aria-label="Show photo 3"></button>
+          </div>
+          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Next photo">›</button>
+        </div>
+      </div>
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <div class="eyebrow">Welcome to Northern Uganda</div>
+          <h1>A welcoming stay in the heart of Lira</h1>
+          <p class="hero-subtitle">Whether you are visiting Northern Uganda for work, a family visit or a special occasion, make Hotel Good News your base in Lira. Discover comfortable accommodation, on-site dining and convenient access to the city.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-book>Request a Booking</button>
+            <a class="btn btn-outline" href="tel:+256392158002">Call Reception</a>
+          </div>
+          <div class="trust-chips" aria-label="Hotel highlights">
+            <span>Central Lira location</span><span>Free Wi-Fi</span><span>Free parking</span><span>24-hour front desk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <form class="booking-panel" id="availabilityForm">
+      <div class="field"><label for="checkin">Check-in</label><input id="checkin" type="date" required></div>
+      <div class="field"><label for="checkout">Check-out</label><input id="checkout" type="date" required></div>
+      <div class="field"><label for="adults">Adults</label><select id="adults"><option>1 Adult</option><option selected>2 Adults</option><option>3 Adults</option><option>4 Adults</option></select></div>
+      <div class="field"><label for="children">Children</label><select id="children"><option selected>0 Children</option><option>1 Child</option><option>2 Children</option></select></div>
+      <div class="field"><label for="roomChoice">Room</label><select id="roomChoice"><option>Single Room</option><option>Deluxe Double</option><option>Executive Double</option></select></div>
+      <button class="btn btn-dark" type="submit">Request Availability</button>
+    </form>
+
+    <section class="section rooms" id="rooms">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Stay with us</div>
+          <h2>Find a room that suits your stay</h2>
+          <p>Choose the Single Room for solo visits, Deluxe Double for two guests, or Executive Double for a comfortable double-room option. Contact reception to confirm beds, features and availability.</p>
+        </div>
+        <div class="room-grid">
+          <article class="room-card">
+            <div class="room-image">
+              <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/03-rooms/14-single-room-listing-hero.jpg" alt="Single Room at Hotel Good News" loading="lazy">
+              <span class="room-badge">Solo stays</span>
+            </div>
+            <div class="room-content">
+              <h3>Single Room</h3>
+              <div class="room-meta"><span>1 Guest</span><span>1 Twin bed</span><span>Wi-Fi</span></div>
+              <div class="room-footer">
+                <div class="price"><strong>Request current rate</strong></div>
+                <button class="btn btn-dark" data-book="Single Room">Request Availability</button>
+              </div>
+            </div>
+          </article>
+          <article class="room-card">
+            <div class="room-image">
+              <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/03-rooms/15-deluxe-double-listing-hero.jpg" alt="Deluxe Double Room at Hotel Good News" loading="lazy">
+              <span class="room-badge">Two guests</span>
+            </div>
+            <div class="room-content">
+              <h3>Deluxe Double</h3>
+              <div class="room-meta"><span>2 Guests</span><span>Queen bed</span><span>City view</span></div>
+              <div class="room-footer">
+                <div class="price"><strong>Request current rate</strong></div>
+                <button class="btn btn-dark" data-book="Deluxe Double">Request Availability</button>
+              </div>
+            </div>
+          </article>
+          <article class="room-card">
+            <div class="room-image">
+              <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/03-rooms/13-executive-double-listing-hero.jpg" alt="Executive Double Room at Hotel Good News" loading="lazy">
+              <span class="room-badge">Double-room option</span>
+            </div>
+            <div class="room-content">
+              <h3>Executive Double</h3>
+              <div class="room-meta"><span>2 Guests</span><span>Queen bed</span><span>Work desk</span></div>
+              <div class="room-footer">
+                <div class="price"><strong>Request current rate</strong></div>
+                <button class="btn btn-dark" data-book="Executive Double">Request Availability</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Why stay here</div>
+          <h2>Everything you need, right in Lira</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon">⌖</div><h3>Convenient Lira location</h3><p>A practical base for business and visits in the city.</p></article>
+          <article class="feature"><div class="feature-icon">◉</div><h3>Accommodation options</h3><p>Select a room option that fits your travel needs.</p></article>
+          <article class="feature"><div class="feature-icon">⌁</div><h3>Dining on site</h3><p>Enjoy a meal or refreshments at the restaurant and lounge.</p></article>
+          <article class="feature"><div class="feature-icon">P</div><h3>Reception support</h3><p>Contact the team for assistance planning your stay.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experiences">
+      <article class="experience-card dining" id="dining">
+        <div class="experience-copy"><div class="eyebrow">Taste of Lira</div><h2>Dining & Drinks</h2><p>Take a break over a meal. Explore our restaurant, breakfast options and bar/lounge, and enquire about dining arrangements.</p><a class="btn btn-outline" href="dining.html">Explore Dining</a></div>
+      </article>
+      <article class="experience-card conference" id="conference">
+        <div class="experience-copy"><div class="eyebrow">Meet & Gather</div><h2>Conferences & Events</h2><p>Planning a workshop, meeting or group event in Lira? Tell us your dates, attendee numbers and catering requirements so the team can discuss suitable arrangements.</p><a class="btn btn-outline" href="conferences.html">Request an Event Quote</a></div>
+      </article>
+    </section>
+
+    <section class="amenities-strip">
+      <div class="container">
+        <div class="amenity-grid">
+          <div class="amenity"><span>⌁</span><p>Free Wi-Fi</p></div>
+          <div class="amenity"><span>P</span><p>Free Parking</p></div>
+          <div class="amenity"><span>◷</span><p>24-hour Front Desk</p></div>
+          <div class="amenity"><span>♜</span><p>Restaurant & Bar</p></div>
+          <div class="amenity"><span>▣</span><p>Conference Space</p></div>
+          <div class="amenity"><span>♙</span><p>Guest Services</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">Discover</div><h2>Take a look around Hotel Good News</h2><p>Browse the building and reception, guest rooms and dining areas.</p></div>
+        <div class="gallery-grid">
+          <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/01-exterior/35-hotel-front-elevation.jpg" alt="Front elevation of Hotel Good News" loading="lazy">
+          <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/02-reception-lobby/05-lobby-lounge.jpg" alt="Hotel guest lounge" loading="lazy">
+          <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/05-dining-bar/29-restaurant-dining-hero.jpg" alt="Hotel restaurant dining area" loading="lazy">
+          <img src="hotel-good-news-photo-pack/public/images/hotel-good-news/05-dining-bar/28-breakfast-dining-area.jpg" alt="Breakfast and event dining area" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section location-section" id="location">
+      <div class="container location-grid">
+        <div>
+          <div class="eyebrow">Find us</div>
+          <h2>Find us in Lira City</h2>
+          <p style="color:#69766f;line-height:1.7">Find us on Oyite Ojok Lane in Lira City. Get directions or contact reception for help planning your arrival.</p>
+          <div class="location-details">
+            <div class="location-detail"><span>⌖</span><span><b>Hotel Good News</b><br>Oyite Ojok Lane, Lira City, Uganda</span></div>
+            <div class="location-detail"><span>☎</span><span><b>Phone</b><br><a href="tel:+256392158002">+256 39 2158002</a></span></div>
+            <div class="location-detail"><span>✉</span><span><b>Email</b><br><a href="mailto:hotelgoodnews17@gmail.com">hotelgoodnews17@gmail.com</a></span></div>
+          </div>
+          <a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=2.23839,32.892921">Get Directions →</a>
+        </div>
+        <div class="map">
+          <iframe title="Map to Hotel Good News" loading="lazy" src="https://www.google.com/maps?q=2.23839,32.892921&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div><div class="eyebrow">Stay in touch</div><h2>Hotel updates and offers</h2><p>Receive hotel updates and offers when available.</p></div>
+        <form class="subscribe" onsubmit="event.preventDefault(); alert('Subscription will be enabled after an approved mailing service is available.')">
+          <input type="email" aria-label="Email address" placeholder="Your email address" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark">H</span><span class="brand-text">Hotel Good News<small>Lira, Uganda</small></span></a>
+          <p>Comfortable accommodation and welcoming service in the heart of Lira.</p>
+        </div>
+        <div><h4>Hotel</h4><a href="rooms.html">Rooms & Rates</a><a href="dining.html">Dining & Bar</a><a href="conferences.html">Conferences</a><a href="gallery.html">Gallery</a></div>
+        <div><h4>Information</h4><a href="contact.html">Contact & Location</a><a href="faq.html">Frequently Asked Questions</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div>
+        <div><h4>Follow</h4><a target="_blank" rel="noopener" href="https://www.facebook.com/hotelgoodnews/">Facebook</a><a href="mailto:hotelgoodnews17@gmail.com">Email Us</a></div>
+      </div>
+      <div class="copyright">© 2026 Hotel Good News Ltd. Room rates and event pricing are available on request pending management confirmation.</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Quick actions">
+    <button class="book" data-book>▣ Book Now</button>
+    <a class="call" href="tel:+256392158002">☎ Call</a>
+    <a class="email" href="mailto:hotelgoodnews17@gmail.com">✉ Email</a>
+  </div>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="bookingTitle">Request a room</h2><button class="close-modal" aria-label="Close">×</button></div>
+      <form class="booking-form" id="bookingForm">
+        <div class="demo-note">This is an availability enquiry. It is not a confirmed reservation or payment.</div>
+        <div class="form-grid">
+          <div><label for="guestName">Full name</label><input id="guestName" name="name" required></div>
+          <div><label for="guestPhone">Phone number</label><input id="guestPhone" name="phone" type="tel" required></div>
+          <div><label for="guestEmail">Email</label><input id="guestEmail" name="email" type="email" required></div>
+          <div><label for="bookingRoom">Room type</label><select id="bookingRoom" name="room"><option>Single Room</option><option>Deluxe Double</option><option>Executive Double</option></select></div>
+          <div><label for="modalCheckin">Check-in</label><input id="modalCheckin" type="date" required></div>
+          <div><label for="modalCheckout">Check-out</label><input id="modalCheckout" type="date" required></div>
+          <div class="full"><label for="special">Special requests</label><textarea id="special" placeholder="Arrival time, dietary needs or accessibility requests"></textarea></div>
+          <div class="full"><button class="btn btn-dark" type="submit" style="width:100%">Send booking request</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
